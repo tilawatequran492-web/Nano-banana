@@ -1,0 +1,6 @@
+{
+  "name": "Remix: Nano Banana Image Batch Generator",
+  "description": "An application to upload a text file of prompts and use the Gemini \u0027nano banana\u0027 model (gemini-2.5-flash-image) to generate an image for each prompt in the file.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
